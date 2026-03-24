@@ -1,1 +1,1 @@
-# EEG-Detection-of-Schizophena-
+
